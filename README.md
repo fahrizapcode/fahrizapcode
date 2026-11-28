@@ -1,5 +1,7 @@
 <!-- ========================================================
   GitHub Profile README — Fahriza
+  Card style used everywhere: bg #0d1117 · border #30363d
+  titles #66BB6A · icons/rings #66BB6A · text #c9d1d9
   ======================================================== -->
 
 <!-- Header banner (Capsule Render) -->
@@ -9,7 +11,7 @@
 
 <!-- Typing animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=2E7D32&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Web3+%26+Blockchain+Enthusiast;Building+Practical+Digital+Products;Always+Learning+%F0%9F%8C%B1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=66BB6A&center=true&vCenter=true&width=720&lines=Full-Stack+Developer;Web3+%26+Blockchain+Enthusiast;Building+Practical+Digital+Products;Always+Learning+%F0%9F%8C%B1" alt="Typing SVG" />
 </p>
 
 <!-- Visitor badge + quick links -->
@@ -19,7 +21,7 @@
   <a href="https://github.com/fahrizapcode?tab=repositories"><img src="https://img.shields.io/badge/Open%20to-Collaborate-2E7D32?style=flat&labelColor=263238" alt="Open to collaborate" /></a>
 </p>
 
----
+<br />
 
 ## 🧑‍💻 About Me
 
@@ -38,8 +40,6 @@ I enjoy building practical digital products that solve real problems, from resea
 > *Build useful things, understand the technology, and keep learning.*
 
 <br clear="right" />
-
----
 
 ## 🛠️ Tech Stack
 
@@ -66,7 +66,7 @@ I enjoy building practical digital products that solve real problems, from resea
   </tr>
 </table>
 
----
+<br />
 
 ## 🚀 Featured Projects
 
@@ -105,17 +105,25 @@ I enjoy building practical digital products that solve real problems, from resea
   </tr>
 </table>
 
----
+<br />
+
+## ⚡ Recent Activity
+
+<!-- Updated every 6 hours by .github/workflows/activity.yml -->
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<br />
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fahrizapcode&show_icons=true&hide_border=true&bg_color=0d1117&title_color=66BB6A&icon_color=2E7D32&text_color=c9d1d9" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahrizapcode&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=66BB6A&text_color=c9d1d9" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fahrizapcode&show_icons=true&bg_color=0d1117&border_color=30363d&border_radius=10&title_color=66BB6A&icon_color=66BB6A&ring_color=66BB6A&text_color=c9d1d9" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahrizapcode&layout=compact&langs_count=8&bg_color=0d1117&border_color=30363d&border_radius=10&title_color=66BB6A&text_color=c9d1d9" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=fahrizapcode&hide_border=true&background=0d1117&ring=2E7D32&fire=66BB6A&currStreakLabel=66BB6A&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=fahrizapcode&background=0d1117&border=30363d&border_radius=10&ring=66BB6A&fire=66BB6A&currStreakLabel=66BB6A&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
 </p>
 
 <details>
@@ -130,7 +138,7 @@ I enjoy building practical digital products that solve real problems, from resea
   </p>
 </details>
 
----
+<br />
 
 ## 🧊 3D Contributions
 
@@ -143,15 +151,15 @@ I enjoy building practical digital products that solve real problems, from resea
   </picture>
 </p>
 
----
+<br />
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=fahrizapcode&theme=algolia&no-frame=true&no-bg=true&margin-w=6&column=7&row=1" alt="GitHub Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=fahrizapcode&theme=matrix&no-frame=true&no-bg=true&margin-w=6&column=7&row=1" alt="GitHub Trophies" />
 </p>
 
----
+<br />
 
 ## 🌱 Currently Exploring
 
@@ -167,15 +175,15 @@ Research & Knowledge Protocols
 Real-world Product Development
 ```
 
----
+<br />
 
 ## 💬 Dev Quote
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=false" alt="Dev Quote" />
+  <img width="600" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&backgroundColor=0d1117&quoteColor=c9d1d9&authorColor=66BB6A&symbolColor=66BB6A" alt="Dev Quote" />
 </p>
 
----
+<br />
 
 ## 🐍 Contribution Snake
 
