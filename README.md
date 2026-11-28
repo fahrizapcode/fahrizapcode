@@ -43,44 +43,26 @@ I enjoy building practical digital products that solve real problems, from resea
 
 ## 🛠️ Tech Stack
 
-<table>
+<table align="center">
   <tr>
     <td align="center" width="140"><b>Frontend</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-    </td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&perline=7" alt="Frontend" /></td>
   </tr>
   <tr>
     <td align="center"><b>Backend &amp; DB</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-    </td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma&perline=7" alt="Backend" /></td>
   </tr>
   <tr>
     <td align="center"><b>Web3</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" />
-      <img src="https://img.shields.io/badge/EVM-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" />
-      <img src="https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white" />
+      <img src="https://skillicons.dev/icons?i=solidity&perline=7" alt="Solidity" />
+      <img height="48" src="https://img.shields.io/badge/EVM-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" alt="EVM" />
+      <img height="48" src="https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white" alt="IPFS" />
     </td>
   </tr>
   <tr>
     <td align="center"><b>Tools</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-      <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-      <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-    </td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,postman&perline=7" alt="Tools" /></td>
   </tr>
 </table>
 
@@ -127,7 +109,6 @@ I enjoy building practical digital products that solve real problems, from resea
 
 ## 📊 GitHub Stats
 
-<!-- GitHub Readme Stats + Streak -->
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=fahrizapcode&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=66BB6A&icon_color=2E7D32&text_color=c9d1d9" alt="GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahrizapcode&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=66BB6A&text_color=c9d1d9" alt="Top Languages" />
@@ -137,13 +118,34 @@ I enjoy building practical digital products that solve real problems, from resea
   <img src="https://streak-stats.demolab.com?user=fahrizapcode&hide_border=true&background=0d1117&ring=2E7D32&fire=66BB6A&currStreakLabel=66BB6A&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
 </p>
 
-<!-- Profile Summary Cards -->
+<!-- Contribution activity graph -->
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fahrizapcode&theme=github_dark" alt="Profile Summary" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fahrizapcode&bg_color=0d1117&color=c9d1d9&title_color=66BB6A&line=2E7D32&point=66BB6A&area=true&area_color=2E7D32&hide_border=true&custom_title=Contribution%20Activity" alt="Activity Graph" />
 </p>
+
+<details>
+  <summary><b>📈 More stats</b></summary>
+  <br />
+  <p align="center">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fahrizapcode&theme=github_dark" alt="Profile Summary" />
+  </p>
+  <p align="center">
+    <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fahrizapcode&theme=github_dark" alt="Repos per Language" />
+    <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fahrizapcode&theme=github_dark" alt="Most Commit Language" />
+  </p>
+</details>
+
+---
+
+## 🧊 3D Contributions
+
+<!-- Generated daily by .github/workflows/profile-3d.yml -->
 <p align="center">
-  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fahrizapcode&theme=github_dark" alt="Repos per Language" />
-  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fahrizapcode&theme=github_dark" alt="Most Commit Language" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Calendar" />
+  </picture>
 </p>
 
 ---
@@ -171,6 +173,25 @@ Real-world Product Development
 ```
 
 ---
+
+## 💬 Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=false" alt="Dev Quote" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<!-- Generated daily by .github/workflows/snake.yml -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fahrizapcode/fahrizapcode/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fahrizapcode/fahrizapcode/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/fahrizapcode/fahrizapcode/output/github-snake-dark.svg" alt="Contribution Snake" />
+  </picture>
+</p>
 
 <!-- Footer banner -->
 <p align="center">
