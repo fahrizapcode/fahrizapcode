@@ -43,7 +43,7 @@
     }
   </style>
 
-  <rect class="bg" x="1" y="1" width="898" height="248" rx="12" stroke="#1f3a26" stroke-width="1.5"/>
+  <rect class="bg" width="900" height="250" rx="12"/>
   <!-- faint grid -->
   <g class="grid">
     <path d="M0 50H900M0 100H900M0 150H900M0 200H900M100 0V250M200 0V250M300 0V250M400 0V250M500 0V250M600 0V250M700 0V250M800 0V250"/>
