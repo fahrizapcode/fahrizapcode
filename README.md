@@ -109,25 +109,18 @@ I enjoy building practical digital products that solve real problems, from resea
 
 ## 📊 GitHub Stats
 
-<!-- Gitshine: contribution card + achievement badges -->
 <p align="center">
-  <a href="https://gitshine.com/stats/fahrizapcode"><img width="100%" src="https://gitshine.com/card/fahrizapcode?theme=night" alt="fahrizapcode's GitHub stats" /></a>
-  <a href="https://gitshine.com/stats/fahrizapcode#badges"><img width="100%" src="https://gitshine.com/badges/fahrizapcode" alt="fahrizapcode's GitHub badges" /></a>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fahrizapcode&show_icons=true&hide_border=true&bg_color=0d1117&title_color=66BB6A&icon_color=2E7D32&text_color=c9d1d9" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahrizapcode&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=66BB6A&text_color=c9d1d9" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=fahrizapcode&hide_border=true&background=0d1117&ring=2E7D32&fire=66BB6A&currStreakLabel=66BB6A&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
 </p>
 
 <details>
   <summary><b>📈 More stats</b></summary>
   <br />
-  <p align="center">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=fahrizapcode&show_icons=true&hide_border=true&bg_color=0d1117&title_color=66BB6A&icon_color=2E7D32&text_color=c9d1d9" alt="GitHub Stats" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahrizapcode&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=66BB6A&text_color=c9d1d9" alt="Top Languages" />
-  </p>
-  <p align="center">
-    <img src="https://streak-stats.demolab.com?user=fahrizapcode&hide_border=true&background=0d1117&ring=2E7D32&fire=66BB6A&currStreakLabel=66BB6A&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
-  </p>
-  <p align="center">
-    <img src="https://github-trophies.vercel.app/?username=fahrizapcode&theme=algolia&no-frame=true&no-bg=true&margin-w=6&column=7&row=1" alt="GitHub Trophies" />
-  </p>
   <p align="center">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fahrizapcode&theme=github_dark" alt="Profile Summary" />
   </p>
@@ -148,6 +141,14 @@ I enjoy building practical digital products that solve real problems, from resea
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
     <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D contribution calendar" />
   </picture>
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=fahrizapcode&theme=algolia&no-frame=true&no-bg=true&margin-w=6&column=7&row=1" alt="GitHub Trophies" />
 </p>
 
 ---
