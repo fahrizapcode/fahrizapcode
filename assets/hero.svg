@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="t d">
+  <title id="t">Fahriza — Full-Stack Developer · Web3 Enthusiast</title>
+  <desc id="d">Animated network of connected nodes with data packets flowing between them, around the name Fahriza.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1410"/>
+      <stop offset=".55" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#10261a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2E7D32" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#2E7D32" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#C8E6C9"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="340" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .edge { stroke: #2E7D32; stroke-opacity: .45; stroke-width: 1.2; }
+    .pkt { stroke: #A5D6A7; stroke-width: 2.6; stroke-linecap: round; fill: none; stroke-dasharray: 2 200; animation: flow 3.2s linear infinite; }
+    @keyframes flow { from { stroke-dashoffset: 202; } to { stroke-dashoffset: 0; } }
+    .node { fill: #0f1a12; stroke: #66BB6A; stroke-width: 1.6; }
+    .core { fill: #66BB6A; animation: pulse 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 0%,100% { opacity: .45; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.15); } }
+    .aura { animation: breathe 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes breathe { 0%,100% { opacity: .7; transform: scale(.95); } 50% { opacity: 1; transform: scale(1.05); } }
+    .name { font: 800 76px 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; letter-spacing: -1px; }
+    .role { font: 600 20px 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; fill: #66BB6A; letter-spacing: .5px; }
+    .mono { font: 13px 'JetBrains Mono', Consolas, monospace; fill: #8b949e; }
+    .caret { fill: #66BB6A; animation: blink 1s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .rise { animation: rise .9s ease-out both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .pkt, .core, .aura, .caret, .rise { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+  <rect width="1000" height="340" fill="url(#bg)"/>
+  <ellipse class="aura" cx="500" cy="170" rx="300" ry="150" fill="url(#glow)"/>
+  <path d="M20 20h.01 M20 60h.01 M20 100h.01 M20 140h.01 M20 180h.01 M20 220h.01 M20 260h.01 M20 300h.01 M60 20h.01 M60 60h.01 M60 100h.01 M60 140h.01 M60 180h.01 M60 220h.01 M60 260h.01 M60 300h.01 M100 20h.01 M100 60h.01 M100 100h.01 M100 140h.01 M100 180h.01 M100 220h.01 M100 260h.01 M100 300h.01 M140 20h.01 M140 60h.01 M140 100h.01 M140 140h.01 M140 180h.01 M140 220h.01 M140 260h.01 M140 300h.01 M180 20h.01 M180 60h.01 M180 100h.01 M180 140h.01 M180 180h.01 M180 220h.01 M180 260h.01 M180 300h.01 M220 20h.01 M220 60h.01 M220 100h.01 M220 140h.01 M220 180h.01 M220 220h.01 M220 260h.01 M220 300h.01 M260 20h.01 M260 60h.01 M260 100h.01 M260 140h.01 M260 180h.01 M260 220h.01 M260 260h.01 M260 300h.01 M300 20h.01 M300 60h.01 M300 100h.01 M300 140h.01 M300 180h.01 M300 220h.01 M300 260h.01 M300 300h.01 M340 20h.01 M340 60h.01 M340 100h.01 M340 140h.01 M340 180h.01 M340 220h.01 M340 260h.01 M340 300h.01 M380 20h.01 M380 60h.01 M380 100h.01 M380 140h.01 M380 180h.01 M380 220h.01 M380 260h.01 M380 300h.01 M420 20h.01 M420 60h.01 M420 100h.01 M420 140h.01 M420 180h.01 M420 220h.01 M420 260h.01 M420 300h.01 M460 20h.01 M460 60h.01 M460 100h.01 M460 140h.01 M460 180h.01 M460 220h.01 M460 260h.01 M460 300h.01 M500 20h.01 M500 60h.01 M500 100h.01 M500 140h.01 M500 180h.01 M500 220h.01 M500 260h.01 M500 300h.01 M540 20h.01 M540 60h.01 M540 100h.01 M540 140h.01 M540 180h.01 M540 220h.01 M540 260h.01 M540 300h.01 M580 20h.01 M580 60h.01 M580 100h.01 M580 140h.01 M580 180h.01 M580 220h.01 M580 260h.01 M580 300h.01 M620 20h.01 M620 60h.01 M620 100h.01 M620 140h.01 M620 180h.01 M620 220h.01 M620 260h.01 M620 300h.01 M660 20h.01 M660 60h.01 M660 100h.01 M660 140h.01 M660 180h.01 M660 220h.01 M660 260h.01 M660 300h.01 M700 20h.01 M700 60h.01 M700 100h.01 M700 140h.01 M700 180h.01 M700 220h.01 M700 260h.01 M700 300h.01 M740 20h.01 M740 60h.01 M740 100h.01 M740 140h.01 M740 180h.01 M740 220h.01 M740 260h.01 M740 300h.01 M780 20h.01 M780 60h.01 M780 100h.01 M780 140h.01 M780 180h.01 M780 220h.01 M780 260h.01 M780 300h.01 M820 20h.01 M820 60h.01 M820 100h.01 M820 140h.01 M820 180h.01 M820 220h.01 M820 260h.01 M820 300h.01 M860 20h.01 M860 60h.01 M860 100h.01 M860 140h.01 M860 180h.01 M860 220h.01 M860 260h.01 M860 300h.01 M900 20h.01 M900 60h.01 M900 100h.01 M900 140h.01 M900 180h.01 M900 220h.01 M900 260h.01 M900 300h.01 M940 20h.01 M940 60h.01 M940 100h.01 M940 140h.01 M940 180h.01 M940 220h.01 M940 260h.01 M940 300h.01 M980 20h.01 M980 60h.01 M980 100h.01 M980 140h.01 M980 180h.01 M980 220h.01 M980 260h.01 M980 300h.01" stroke="#66BB6A" stroke-opacity=".12" stroke-width="2" stroke-linecap="round"/>
+  <line class="edge" x1="193" y1="163" x2="173" y2="206"/>
+  <line class="edge" x1="193" y1="163" x2="82" y2="77"/>
+  <line class="edge" x1="193" y1="163" x2="135" y2="108"/>
+  <line class="edge" x1="193" y1="163" x2="235" y2="101"/>
+  <line class="edge" x1="193" y1="163" x2="330" y2="52"/>
+  <line class="edge" x1="173" y1="206" x2="150" y2="243"/>
+  <line class="edge" x1="173" y1="206" x2="123" y2="253"/>
+  <line class="edge" x1="173" y1="206" x2="91" y2="168"/>
+  <line class="edge" x1="173" y1="206" x2="330" y2="300"/>
+  <line class="edge" x1="150" y1="243" x2="123" y2="253"/>
+  <line class="edge" x1="150" y1="243" x2="81" y2="219"/>
+  <line class="edge" x1="150" y1="243" x2="330" y2="300"/>
+  <line class="edge" x1="123" y1="253" x2="81" y2="219"/>
+  <line class="edge" x1="81" y1="219" x2="91" y2="168"/>
+  <line class="edge" x1="91" y1="168" x2="82" y2="77"/>
+  <line class="edge" x1="91" y1="168" x2="135" y2="108"/>
+  <line class="edge" x1="82" y1="77" x2="135" y2="108"/>
+  <line class="edge" x1="135" y1="108" x2="235" y2="101"/>
+  <line class="edge" x1="235" y1="101" x2="330" y2="52"/>
+  <line class="edge" x1="933" y1="174" x2="883" y2="211"/>
+  <line class="edge" x1="933" y1="174" x2="870" y2="122"/>
+  <line class="edge" x1="933" y1="174" x2="891" y2="119"/>
+  <line class="edge" x1="883" y1="211" x2="855" y2="237"/>
+  <line class="edge" x1="883" y1="211" x2="846" y2="221"/>
+  <line class="edge" x1="855" y1="237" x2="846" y2="221"/>
+  <line class="edge" x1="855" y1="237" x2="766" y2="221"/>
+  <line class="edge" x1="846" y1="221" x2="766" y2="221"/>
+  <line class="edge" x1="846" y1="221" x2="773" y2="159"/>
+  <line class="edge" x1="766" y1="221" x2="773" y2="159"/>
+  <line class="edge" x1="766" y1="221" x2="670" y2="300"/>
+  <line class="edge" x1="773" y1="159" x2="831" y2="103"/>
+  <line class="edge" x1="773" y1="159" x2="670" y2="52"/>
+  <line class="edge" x1="773" y1="159" x2="670" y2="300"/>
+  <line class="edge" x1="831" y1="103" x2="870" y2="122"/>
+  <line class="edge" x1="831" y1="103" x2="891" y2="119"/>
+  <line class="edge" x1="831" y1="103" x2="670" y2="52"/>
+  <line class="edge" x1="870" y1="122" x2="891" y2="119"/>
+  <line class="edge" x1="330" y1="52" x2="500" y2="34"/>
+  <line class="edge" x1="500" y1="34" x2="670" y2="52"/>
+  <line class="edge" x1="330" y1="300" x2="500" y2="314"/>
+  <line class="edge" x1="500" y1="314" x2="670" y2="300"/>
+  <path class="pkt" style="animation-delay:0.00s" d="M173 206L193 163"/>
+  <path class="pkt" style="animation-delay:2.46s" d="M193 163L135 108"/>
+  <path class="pkt" style="animation-delay:1.72s" d="M330 52L193 163"/>
+  <path class="pkt" style="animation-delay:0.98s" d="M173 206L123 253"/>
+  <path class="pkt" style="animation-delay:0.24s" d="M330 300L173 206"/>
+  <path class="pkt" style="animation-delay:2.70s" d="M150 243L81 219"/>
+  <path class="pkt" style="animation-delay:1.96s" d="M81 219L123 253"/>
+  <path class="pkt" style="animation-delay:1.22s" d="M91 168L82 77"/>
+  <path class="pkt" style="animation-delay:0.48s" d="M135 108L82 77"/>
+  <path class="pkt" style="animation-delay:2.94s" d="M235 101L330 52"/>
+  <path class="pkt" style="animation-delay:2.20s" d="M870 122L933 174"/>
+  <path class="pkt" style="animation-delay:1.46s" d="M883 211L855 237"/>
+  <path class="pkt" style="animation-delay:0.72s" d="M846 221L855 237"/>
+  <path class="pkt" style="animation-delay:3.18s" d="M846 221L766 221"/>
+  <path class="pkt" style="animation-delay:2.44s" d="M773 159L766 221"/>
+  <path class="pkt" style="animation-delay:1.70s" d="M773 159L831 103"/>
+  <path class="pkt" style="animation-delay:0.96s" d="M670 300L773 159"/>
+  <path class="pkt" style="animation-delay:0.22s" d="M831 103L891 119"/>
+  <path class="pkt" style="animation-delay:2.68s" d="M891 119L870 122"/>
+  <path class="pkt" style="animation-delay:1.94s" d="M500 34L670 52"/>
+  <path class="pkt" style="animation-delay:1.20s" d="M670 300L500 314"/>
+  <circle class="node" cx="193" cy="163" r="8"/>
+  <circle class="core" style="animation-delay:0.00s" cx="193" cy="163" r="4.8"/>
+  <circle class="node" cx="173" cy="206" r="6"/>
+  <circle class="core" style="animation-delay:0.41s" cx="173" cy="206" r="2.8"/>
+  <circle class="node" cx="150" cy="243" r="6"/>
+  <circle class="core" style="animation-delay:0.82s" cx="150" cy="243" r="2.8"/>
+  <circle class="node" cx="123" cy="253" r="8"/>
+  <circle class="core" style="animation-delay:1.23s" cx="123" cy="253" r="4.8"/>
+  <circle class="node" cx="81" cy="219" r="6"/>
+  <circle class="core" style="animation-delay:1.64s" cx="81" cy="219" r="2.8"/>
+  <circle class="node" cx="91" cy="168" r="6"/>
+  <circle class="core" style="animation-delay:2.05s" cx="91" cy="168" r="2.8"/>
+  <circle class="node" cx="82" cy="77" r="8"/>
+  <circle class="core" style="animation-delay:2.46s" cx="82" cy="77" r="4.8"/>
+  <circle class="node" cx="135" cy="108" r="6"/>
+  <circle class="core" style="animation-delay:0.07s" cx="135" cy="108" r="2.8"/>
+  <circle class="node" cx="235" cy="101" r="6"/>
+  <circle class="core" style="animation-delay:0.48s" cx="235" cy="101" r="2.8"/>
+  <circle class="node" cx="933" cy="174" r="8"/>
+  <circle class="core" style="animation-delay:0.89s" cx="933" cy="174" r="4.8"/>
+  <circle class="node" cx="883" cy="211" r="6"/>
+  <circle class="core" style="animation-delay:1.30s" cx="883" cy="211" r="2.8"/>
+  <circle class="node" cx="855" cy="237" r="6"/>
+  <circle class="core" style="animation-delay:1.71s" cx="855" cy="237" r="2.8"/>
+  <circle class="node" cx="846" cy="221" r="8"/>
+  <circle class="core" style="animation-delay:2.12s" cx="846" cy="221" r="4.8"/>
+  <circle class="node" cx="766" cy="221" r="6"/>
+  <circle class="core" style="animation-delay:2.53s" cx="766" cy="221" r="2.8"/>
+  <circle class="node" cx="773" cy="159" r="6"/>
+  <circle class="core" style="animation-delay:0.14s" cx="773" cy="159" r="2.8"/>
+  <circle class="node" cx="831" cy="103" r="8"/>
+  <circle class="core" style="animation-delay:0.55s" cx="831" cy="103" r="4.8"/>
+  <circle class="node" cx="870" cy="122" r="6"/>
+  <circle class="core" style="animation-delay:0.96s" cx="870" cy="122" r="2.8"/>
+  <circle class="node" cx="891" cy="119" r="6"/>
+  <circle class="core" style="animation-delay:1.37s" cx="891" cy="119" r="2.8"/>
+  <circle class="node" cx="330" cy="52" r="8"/>
+  <circle class="core" style="animation-delay:1.78s" cx="330" cy="52" r="4.8"/>
+  <circle class="node" cx="500" cy="34" r="6"/>
+  <circle class="core" style="animation-delay:2.19s" cx="500" cy="34" r="2.8"/>
+  <circle class="node" cx="670" cy="52" r="6"/>
+  <circle class="core" style="animation-delay:2.60s" cx="670" cy="52" r="2.8"/>
+  <circle class="node" cx="330" cy="300" r="8"/>
+  <circle class="core" style="animation-delay:0.21s" cx="330" cy="300" r="4.8"/>
+  <circle class="node" cx="500" cy="314" r="6"/>
+  <circle class="core" style="animation-delay:0.62s" cx="500" cy="314" r="2.8"/>
+  <circle class="node" cx="670" cy="300" r="6"/>
+  <circle class="core" style="animation-delay:1.03s" cx="670" cy="300" r="2.8"/>
+  <g class="rise">
+    <text class="name" x="500" y="168" text-anchor="middle" fill="url(#name)">Fahriza</text>
+    <text class="role" x="500" y="206" text-anchor="middle">Full-Stack Developer · Web3 Enthusiast</text>
+    <text class="mono" x="500" y="244" text-anchor="middle">~/building <tspan fill="#c9d1d9">→ Xplover Research Protocol</tspan></text>
+    <rect class="caret" x="654" y="233" width="8" height="14"/>
+  </g>
+  </g>
+  <rect x=".75" y=".75" width="998.5" height="338.5" rx="15.5" fill="none" stroke="#1f3a26" stroke-width="1.5"/>
+</svg>

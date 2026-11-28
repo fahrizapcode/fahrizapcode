@@ -1,20 +1,13 @@
 <!-- ========================================================
   GitHub Profile README — Fahriza
-  Card style used everywhere: bg #0d1117 · border #30363d
-  titles #66BB6A · icons/rings #66BB6A · text #c9d1d9
+  Card style: bg #0d1117 · border #30363d · titles/icons #66BB6A
   ======================================================== -->
 
-<!-- Header banner (Capsule Render) -->
+<!-- Hero: original animated Web3 network banner (assets/hero.svg) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B5E20,50:2E7D32,100:66BB6A&height=200&section=header&text=Hi%2C%20I'm%20Fahriza%20%F0%9F%91%8B&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Web3%20Enthusiast&descAlignY=58&descSize=18&animation=fadeIn" alt="Header" />
+  <img width="100%" src="./assets/hero.svg" alt="Fahriza — Full-Stack Developer · Web3 Enthusiast, building Xplover Research Protocol" />
 </p>
 
-<!-- Typing animation -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=66BB6A&center=true&vCenter=true&width=720&lines=Full-Stack+Developer;Web3+%26+Blockchain+Enthusiast;Building+Practical+Digital+Products;Always+Learning+%F0%9F%8C%B1" alt="Typing SVG" />
-</p>
-
-<!-- Visitor badge + quick links -->
 <p align="center">
   <img src="https://api.visitorbadge.io/api/visitors?path=fahrizapcode&label=Profile%20Views&labelColor=%23263238&countColor=%232E7D32&style=flat" alt="Visitors" />
   <a href="https://github.com/fahrizapcode?tab=followers"><img src="https://img.shields.io/github/followers/fahrizapcode?label=Followers&style=flat&color=2E7D32&labelColor=263238&logo=github" alt="Followers" /></a>
@@ -25,16 +18,13 @@
 
 ## 🧑‍💻 About Me
 
-<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding" />
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding" />
 
-I'm a **Full-Stack Developer** interested in **Web3, Blockchain, and product development**.
+I'm a **Full-Stack Developer** who likes turning ideas into practical products, from research and collaboration platforms to blockchain-based traceability.
 
-I enjoy building practical digital products that solve real problems, from research and collaboration platforms to blockchain-based traceability systems.
-
-- 🔭 Currently building **Xplover Research Protocol**
-- 🌱 Exploring **Web3, Smart Contracts, and decentralized applications**
-- 💻 Experienced with **React, Next.js, Node.js, TypeScript, and PostgreSQL**
-- 🧩 Combining **technology, research, and real-world impact**
+- 🔭 Building **Xplover Research Protocol**
+- 🌱 Exploring **smart contracts, EVM, and dApps**
+- 💻 Shipping with **React, Next.js, Node.js, TypeScript, PostgreSQL**
 - 🎓 Informatics student at **UIN Sunan Gunung Djati Bandung**
 
 > *Build useful things, understand the technology, and keep learning.*
@@ -107,6 +97,34 @@ I enjoy building practical digital products that solve real problems, from resea
 
 <br />
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fahrizapcode&show_icons=true&bg_color=0d1117&border_color=30363d&border_radius=10&title_color=66BB6A&icon_color=66BB6A&ring_color=66BB6A&text_color=c9d1d9" alt="GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=fahrizapcode&background=0d1117&border=30363d&border_radius=10&ring=66BB6A&fire=66BB6A&currStreakLabel=66BB6A&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img width="100%" src="./profile-3d-contrib/profile-night-green.svg" alt="3D contribution calendar" />
+  </picture>
+</p>
+
+<details>
+  <summary><b>📈 More stats</b></summary>
+  <br />
+  <p align="center">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahrizapcode&layout=compact&langs_count=8&bg_color=0d1117&border_color=30363d&border_radius=10&title_color=66BB6A&text_color=c9d1d9" alt="Top Languages" />
+  </p>
+  <p align="center">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fahrizapcode&theme=github_dark" alt="Profile Summary" />
+  </p>
+</details>
+
+<br />
+
 ## ⚡ Recent Activity
 
 <!-- Updated every 6 hours by .github/workflows/activity.yml -->
@@ -119,90 +137,7 @@ I enjoy building practical digital products that solve real problems, from resea
 6. 💪 Opened PR [#7](https://github.com/IrsyadmTqM/radar-lomba/pull/7) in [IrsyadmTqM/radar-lomba](https://github.com/IrsyadmTqM/radar-lomba)
 <!--END_SECTION:activity-->
 
-<br />
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fahrizapcode&show_icons=true&bg_color=0d1117&border_color=30363d&border_radius=10&title_color=66BB6A&icon_color=66BB6A&ring_color=66BB6A&text_color=c9d1d9" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahrizapcode&layout=compact&langs_count=8&bg_color=0d1117&border_color=30363d&border_radius=10&title_color=66BB6A&text_color=c9d1d9" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=fahrizapcode&background=0d1117&border=30363d&border_radius=10&ring=66BB6A&fire=66BB6A&currStreakLabel=66BB6A&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
-</p>
-
-<details>
-  <summary><b>📈 More stats</b></summary>
-  <br />
-  <p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fahrizapcode&theme=github_dark" alt="Profile Summary" />
-  </p>
-  <p align="center">
-    <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fahrizapcode&theme=github_dark" alt="Repos per Language" />
-    <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fahrizapcode&theme=github_dark" alt="Most Commit Language" />
-  </p>
-</details>
-
-<br />
-
-## 🧊 3D Contributions
-
-<!-- Generated daily by .github/workflows/profile-3d.yml -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-    <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D contribution calendar" />
-  </picture>
-</p>
-
-<br />
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=fahrizapcode&theme=matrix&no-frame=true&no-bg=true&margin-w=6&column=7&row=1" alt="GitHub Trophies" />
-</p>
-
-<br />
-
-## 🌱 Currently Exploring
-
-```text
-Web3 & Blockchain
-        ↓
-Smart Contracts & EVM
-        ↓
-Decentralized Applications
-        ↓
-Research & Knowledge Protocols
-        ↓
-Real-world Product Development
-```
-
-<br />
-
-## 💬 Dev Quote
-
-<p align="center">
-  <img width="600" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&backgroundColor=0d1117&quoteColor=c9d1d9&authorColor=66BB6A&symbolColor=66BB6A" alt="Dev Quote" />
-</p>
-
-<br />
-
-## 🐍 Contribution Snake
-
-<!-- Generated daily by .github/workflows/snake.yml -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fahrizapcode/fahrizapcode/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fahrizapcode/fahrizapcode/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/fahrizapcode/fahrizapcode/output/github-snake-dark.svg" alt="Contribution snake" />
-  </picture>
-</p>
-
 <!-- Footer banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:66BB6A,50:2E7D32,100:1B5E20&height=120&section=footer" alt="Footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:66BB6A,50:2E7D32,100:1B5E20&height=110&section=footer" alt="Footer" />
 </p>
