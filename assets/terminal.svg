@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="t d">
+  <title id="t">fahriza@web3 — neofetch</title>
+  <desc id="d">Terminal showing Fahriza's profile: Full-Stack Developer focused on Web3, building Xplover Research Protocol, Informatics student at UIN Sunan Gunung Djati Bandung.</desc>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .frame { fill: #0d1117; stroke: #1f3a26; stroke-width: 1.5; }
+    .bar { fill: #0f1a12; }
+    .muted { fill: #8b949e; font-size: 12px; }
+    .prompt { fill: #66BB6A; font-size: 14px; font-weight: 700; }
+    .cmd { fill: #c9d1d9; font-size: 14px; }
+    .host { fill: #66BB6A; font-size: 15px; font-weight: 700; }
+    .rule { stroke: #1f3a26; stroke-width: 1.5; }
+    .k { fill: #66BB6A; font-size: 13.5px; font-weight: 700; }
+    .v { fill: #c9d1d9; font-size: 13.5px; }
+    .hex { fill: #0f1a12; stroke: #2E7D32; stroke-width: 2; }
+    .hex2 { fill: none; stroke: #66BB6A; stroke-width: 1; stroke-dasharray: 4 6; animation: spin 18s linear infinite; transform-origin: 140px 180px; }
+    .logo { fill: #66BB6A; font-size: 46px; font-weight: 800; }
+
+    /* typing the command */
+    .typed { clip-path: inset(0 100% 0 0); animation: type .9s steps(8) .3s forwards; }
+    @keyframes type { to { clip-path: inset(0 0 0 0); } }
+
+    /* output lines appear one by one */
+    .ln { opacity: 0; animation: show .35s ease-out forwards; }
+    @keyframes show { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+
+    .cursor { fill: #66BB6A; animation: blink 1s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: .5; } 50% { opacity: 1; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .typed { animation: none; clip-path: none; }
+      .ln { animation: none; opacity: 1; }
+      .hex2, .cursor, .pulse { animation: none; }
+    }
+  </style>
+
+  <!-- window -->
+  <rect class="frame" x="1" y="1" width="898" height="318" rx="12"/>
+  <path class="bar" d="M13 1.75 H887 A11.25 11.25 0 0 1 898.25 13 V34 H1.75 V13 A11.25 11.25 0 0 1 13 1.75 Z"/>
+  <line class="rule" x1="1" y1="34" x2="899" y2="34"/>
+  <circle cx="22" cy="18" r="5.5" fill="#1B5E20"/>
+  <circle cx="40" cy="18" r="5.5" fill="#2E7D32"/>
+  <circle cx="58" cy="18" r="5.5" fill="#66BB6A"/>
+  <text class="mono muted" x="450" y="22" text-anchor="middle">fahriza@web3: ~</text>
+
+  <!-- command -->
+  <text class="mono prompt" x="24" y="64">$</text>
+  <text class="mono cmd typed" x="40" y="64">neofetch</text>
+
+  <!-- logo -->
+  <g class="ln" style="animation-delay:1.2s">
+    <polygon class="hex" points="140,110 200.6,145 200.6,215 140,250 79.4,215 79.4,145"/>
+    <circle class="hex2" cx="140" cy="180" r="88"/>
+    <text class="mono logo pulse" x="140" y="196" text-anchor="middle">FZ</text>
+  </g>
+
+  <!-- info -->
+  <g class="ln" style="animation-delay:1.3s">
+    <text class="mono host" x="270" y="98">fahriza<tspan fill="#c9d1d9">@</tspan>web3</text>
+    <line class="rule" x1="270" y1="108" x2="420" y2="108"/>
+  </g>
+  <text class="mono ln" style="animation-delay:1.45s" x="270" y="132"><tspan class="k">Role</tspan><tspan class="v" x="370">Full-Stack Developer</tspan></text>
+  <text class="mono ln" style="animation-delay:1.6s"  x="270" y="154"><tspan class="k">Focus</tspan><tspan class="v" x="370">Web3 · Blockchain · Product Development</tspan></text>
+  <text class="mono ln" style="animation-delay:1.75s" x="270" y="176"><tspan class="k">Building</tspan><tspan class="v" x="370">Xplover Research Protocol</tspan></text>
+  <text class="mono ln" style="animation-delay:1.9s"  x="270" y="198"><tspan class="k">Stack</tspan><tspan class="v" x="370">React · Next.js · Node.js · TypeScript · PostgreSQL</tspan></text>
+  <text class="mono ln" style="animation-delay:2.05s" x="270" y="220"><tspan class="k">Web3</tspan><tspan class="v" x="370">Solidity · EVM · IPFS</tspan></text>
+  <text class="mono ln" style="animation-delay:2.2s"  x="270" y="242"><tspan class="k">Campus</tspan><tspan class="v" x="370">Informatics @ UIN Sunan Gunung Djati Bandung</tspan></text>
+  <text class="mono ln" style="animation-delay:2.35s" x="270" y="264"><tspan class="k">Motto</tspan><tspan class="v" x="370" font-style="italic">Build useful things, keep learning.</tspan></text>
+
+  <!-- palette blocks -->
+  <g class="ln" style="animation-delay:2.5s">
+    <rect x="270" y="278" width="22" height="12" fill="#0f1a12"/>
+    <rect x="292" y="278" width="22" height="12" fill="#1B5E20"/>
+    <rect x="314" y="278" width="22" height="12" fill="#2E7D32"/>
+    <rect x="336" y="278" width="22" height="12" fill="#43A047"/>
+    <rect x="358" y="278" width="22" height="12" fill="#66BB6A"/>
+    <rect x="380" y="278" width="22" height="12" fill="#A5D6A7"/>
+    <rect x="402" y="278" width="22" height="12" fill="#c9d1d9"/>
+  </g>
+
+  <!-- prompt + cursor -->
+  <g class="ln" style="animation-delay:2.7s">
+    <text class="mono prompt" x="24" y="300">$</text>
+    <rect class="cursor" x="40" y="289" width="9" height="15"/>
+  </g>
+</svg>
