@@ -111,6 +111,12 @@ I enjoy building practical digital products that solve real problems, from resea
 
 <!-- Updated every 6 hours by .github/workflows/activity.yml -->
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#9](https://github.com/IrsyadmTqM/radar-lomba/pull/9) in [IrsyadmTqM/radar-lomba](https://github.com/IrsyadmTqM/radar-lomba)
+2. 💪 Opened PR [#9](https://github.com/IrsyadmTqM/radar-lomba/pull/9) in [IrsyadmTqM/radar-lomba](https://github.com/IrsyadmTqM/radar-lomba)
+3. 🎉 Merged PR [#8](https://github.com/IrsyadmTqM/radar-lomba/pull/8) in [IrsyadmTqM/radar-lomba](https://github.com/IrsyadmTqM/radar-lomba)
+4. 💪 Opened PR [#8](https://github.com/IrsyadmTqM/radar-lomba/pull/8) in [IrsyadmTqM/radar-lomba](https://github.com/IrsyadmTqM/radar-lomba)
+5. 🎉 Merged PR [#7](https://github.com/IrsyadmTqM/radar-lomba/pull/7) in [IrsyadmTqM/radar-lomba](https://github.com/IrsyadmTqM/radar-lomba)
+6. 💪 Opened PR [#7](https://github.com/IrsyadmTqM/radar-lomba/pull/7) in [IrsyadmTqM/radar-lomba](https://github.com/IrsyadmTqM/radar-lomba)
 <!--END_SECTION:activity-->
 
 <br />
