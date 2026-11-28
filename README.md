@@ -19,6 +19,11 @@
   <a href="https://github.com/fahrizapcode?tab=repositories"><img src="https://img.shields.io/badge/Open%20to-Collaborate-2E7D32?style=flat&labelColor=263238" alt="Open to collaborate" /></a>
 </p>
 
+<!-- Animated profile card (card-api, cyber theme) -->
+<p align="center">
+  <img width="720" src="https://card-api-three.vercel.app/api/card?theme=cyber&name=Fahriza&initials=FZ&role=Full-Stack+%26+Web3+Developer&tags=Next.js%2CTypeScript%2CSolidity%2CIPFS&github=https%3A%2F%2Fgithub.com%2Ffahrizapcode" alt="Fahriza — Full-Stack & Web3 Developer" />
+</p>
+
 ---
 
 ## 🧑‍💻 About Me
@@ -70,6 +75,11 @@ I enjoy building practical digital products that solve real problems, from resea
 
 ## 🚀 Featured Projects
 
+<!-- Custom animated SVG stored in this repo -->
+<p align="center">
+  <img width="100%" src="./assets/project-chain.svg" alt="Project chain: Genesis → IF-Collab → HalalChain → Xplover (mining)" />
+</p>
+
 <table>
   <tr>
     <td width="33%" valign="top">
@@ -118,11 +128,6 @@ I enjoy building practical digital products that solve real problems, from resea
   <img src="https://streak-stats.demolab.com?user=fahrizapcode&hide_border=true&background=0d1117&ring=2E7D32&fire=66BB6A&currStreakLabel=66BB6A&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
 </p>
 
-<!-- Contribution activity graph -->
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fahrizapcode&bg_color=0d1117&color=c9d1d9&title_color=66BB6A&line=2E7D32&point=66BB6A&area=true&area_color=2E7D32&hide_border=true&custom_title=Contribution%20Activity" alt="Activity Graph" />
-</p>
-
 <details>
   <summary><b>📈 More stats</b></summary>
   <br />
@@ -140,7 +145,7 @@ I enjoy building practical digital products that solve real problems, from resea
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=fahrizapcode&theme=algolia&no-frame=true&no-bg=true&margin-w=6&column=7&row=1" alt="GitHub Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=fahrizapcode&theme=algolia&no-frame=true&no-bg=true&margin-w=6&column=7&row=1" alt="GitHub Trophies" />
 </p>
 
 ---
@@ -161,10 +166,14 @@ Real-world Product Development
 
 ---
 
-## 💬 Dev Quote
+## 💬 Daily Inspiration
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=false" alt="Dev Quote" />
+</p>
+
+<p align="center">
+  <img src="https://chinmay29hub-haiku-readme.vercel.app/api?theme=cyberpunk&type=horizontal&border=true&font=JetBrains+Mono" alt="Tech Haiku" />
 </p>
 
 <!-- Footer banner -->
