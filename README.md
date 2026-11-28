@@ -137,19 +137,6 @@ I enjoy building practical digital products that solve real problems, from resea
 
 ---
 
-## 🧊 3D Contributions
-
-<!-- Generated daily by .github/workflows/profile-3d.yml -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-    <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Calendar" />
-  </picture>
-</p>
-
----
-
 ## 🏆 GitHub Trophies
 
 <p align="center">
@@ -178,19 +165,6 @@ Real-world Product Development
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=false" alt="Dev Quote" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<!-- Generated daily by .github/workflows/snake.yml -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fahrizapcode/fahrizapcode/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fahrizapcode/fahrizapcode/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/fahrizapcode/fahrizapcode/output/github-snake-dark.svg" alt="Contribution Snake" />
-  </picture>
 </p>
 
 <!-- Footer banner -->
