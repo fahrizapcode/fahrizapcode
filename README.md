@@ -129,12 +129,12 @@ I'm a **Full-Stack Developer** who likes turning ideas into practical products, 
 
 <!-- Updated every 6 hours by .github/workflows/activity.yml -->
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/fahrizapcode/bayyinah-app/pull/3) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
-2. 💪 Opened PR [#3](https://github.com/fahrizapcode/bayyinah-app/pull/3) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
-3. 🎉 Merged PR [#2](https://github.com/fahrizapcode/bayyinah-app/pull/2) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
-4. 💪 Opened PR [#2](https://github.com/fahrizapcode/bayyinah-app/pull/2) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
-5. 🎉 Merged PR [#24](https://github.com/IrsyadmTqM/radar-lomba/pull/24) in [IrsyadmTqM/radar-lomba](https://github.com/IrsyadmTqM/radar-lomba)
-6. 💪 Opened PR [#24](https://github.com/IrsyadmTqM/radar-lomba/pull/24) in [IrsyadmTqM/radar-lomba](https://github.com/IrsyadmTqM/radar-lomba)
+1. 💪 Opened PR [#5](https://github.com/fahrizapcode/bayyinah-app/pull/5) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
+2. 🎉 Merged PR [#4](https://github.com/fahrizapcode/bayyinah-app/pull/4) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
+3. 💪 Opened PR [#4](https://github.com/fahrizapcode/bayyinah-app/pull/4) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
+4. 🎉 Merged PR [#3](https://github.com/fahrizapcode/bayyinah-app/pull/3) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
+5. 💪 Opened PR [#3](https://github.com/fahrizapcode/bayyinah-app/pull/3) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
+6. 🎉 Merged PR [#2](https://github.com/fahrizapcode/bayyinah-app/pull/2) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
 <!--END_SECTION:activity-->
 
 <!-- Footer banner -->
