@@ -3,9 +3,9 @@
   Card style: bg #0d1117 · border #30363d · titles/icons #66BB6A
   ======================================================== -->
 
-<!-- Hero: original animated Web3 network banner (assets/hero.svg) -->
+<!-- Hero: minimal name banner (assets/hero.svg) -->
 <p align="center">
-  <img width="100%" src="./assets/hero.svg" alt="Fahriza — Full-Stack Developer · Web3 Enthusiast, building Xplover Research Protocol" />
+  <img width="100%" src="./assets/hero.svg" alt="Fahriza — Full-Stack Developer · Web3" />
 </p>
 
 <p align="center">
@@ -20,11 +20,12 @@
 
 <img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding" />
 
-I'm a **Full-Stack Developer** who likes turning ideas into practical products, from research and collaboration platforms to blockchain-based traceability.
+I'm a **Full-Stack Developer** passionate about building practical products and exploring emerging technologies.
 
-- 🔭 Building **Xplover Research Protocol**
-- 🌱 Exploring **smart contracts, EVM, and dApps**
-- 💻 Shipping with **React, Next.js, Node.js, TypeScript, PostgreSQL**
+- 🔭 Building **Web3 applications** and exploring real-world use cases
+- 🌱 Exploring **Blockchain, Smart Contracts, EVM, and System Design**
+- 💻 Working with **React, Next.js, Node.js, TypeScript, PostgreSQL, and Solidity**
+- 🚀 Interested in **Software Engineering, Product Development, and Emerging Technologies**
 - 🎓 Informatics student at **UIN Sunan Gunung Djati Bandung**
 
 > *Build useful things, understand the technology, and keep learning.*
@@ -59,18 +60,6 @@ I'm a **Full-Stack Developer** who likes turning ideas into practical products, 
       <img height="48" src="https://img.shields.io/badge/Reactive_Network-2E7D32?style=for-the-badge" alt="Reactive Network" />
       <img height="48" src="https://img.shields.io/badge/Stellar_(Soroban)-7D00FF?style=for-the-badge&logo=stellar&logoColor=white" alt="Stellar Soroban" />
       <img height="48" src="https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white" alt="IPFS" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Mobile</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=kotlin,androidstudio&perline=7" alt="Kotlin and Android Studio" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>AI</b></td>
-    <td>
-      <img height="48" src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
     </td>
   </tr>
   <tr>
