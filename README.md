@@ -100,7 +100,6 @@ I'm a **Full-Stack Developer** who likes turning ideas into practical products, 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fahrizapcode&theme=github_dark" alt="GitHub Stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=fahrizapcode&background=0d1117&border=30363d&border_radius=10&ring=66BB6A&fire=66BB6A&currStreakLabel=66BB6A&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
 </p>
 
@@ -112,31 +111,7 @@ I'm a **Full-Stack Developer** who likes turning ideas into practical products, 
   </picture>
 </p>
 
-<details>
-  <summary><b>📈 More stats</b></summary>
-  <br />
-  <p align="center">
-    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fahrizapcode&theme=github_dark" alt="Repos per Language" />
-    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fahrizapcode&theme=github_dark" alt="Most Commit Language" />
-  </p>
-  <p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fahrizapcode&theme=github_dark" alt="Profile Summary" />
-  </p>
-</details>
-
 <br />
-
-## ⚡ Recent Activity
-
-<!-- Updated every 6 hours by .github/workflows/activity.yml -->
-<!--START_SECTION:activity-->
-1. 💪 Opened PR [#5](https://github.com/fahrizapcode/bayyinah-app/pull/5) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
-2. 🎉 Merged PR [#4](https://github.com/fahrizapcode/bayyinah-app/pull/4) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
-3. 💪 Opened PR [#4](https://github.com/fahrizapcode/bayyinah-app/pull/4) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
-4. 🎉 Merged PR [#3](https://github.com/fahrizapcode/bayyinah-app/pull/3) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
-5. 💪 Opened PR [#3](https://github.com/fahrizapcode/bayyinah-app/pull/3) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
-6. 🎉 Merged PR [#2](https://github.com/fahrizapcode/bayyinah-app/pull/2) in [fahrizapcode/bayyinah-app](https://github.com/fahrizapcode/bayyinah-app)
-<!--END_SECTION:activity-->
 
 <!-- Footer banner -->
 <p align="center">
