@@ -36,23 +36,48 @@ I'm a **Full-Stack Developer** who likes turning ideas into practical products, 
 <table align="center">
   <tr>
     <td align="center" width="140"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&perline=7" alt="Frontend" /></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,vite,html,css&perline=8" alt="Frontend" />
+      <img height="48" src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
+    </td>
   </tr>
   <tr>
     <td align="center"><b>Backend &amp; DB</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma&perline=7" alt="Backend" /></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,python,postgres,sqlite,prisma&perline=7" alt="Backend" />
+      <img height="48" src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+    </td>
   </tr>
   <tr>
     <td align="center"><b>Web3</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=solidity&perline=7" alt="Solidity" />
+      <img src="https://skillicons.dev/icons?i=solidity,rust&perline=7" alt="Solidity and Rust" />
       <img height="48" src="https://img.shields.io/badge/EVM-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" alt="EVM" />
+      <img height="48" src="https://img.shields.io/badge/Base-0052FF?style=for-the-badge&logo=coinbase&logoColor=white" alt="Base" />
+      <img height="48" src="https://img.shields.io/badge/Foundry-1C1C1C?style=for-the-badge" alt="Foundry" />
+      <img height="48" src="https://img.shields.io/badge/Hardhat-F7DF1E?style=for-the-badge" alt="Hardhat" />
+      <img height="48" src="https://img.shields.io/badge/Reactive_Network-2E7D32?style=for-the-badge" alt="Reactive Network" />
+      <img height="48" src="https://img.shields.io/badge/Stellar_(Soroban)-7D00FF?style=for-the-badge&logo=stellar&logoColor=white" alt="Stellar Soroban" />
       <img height="48" src="https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white" alt="IPFS" />
     </td>
   </tr>
   <tr>
+    <td align="center"><b>Mobile</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=kotlin,androidstudio&perline=7" alt="Kotlin and Android Studio" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>AI</b></td>
+    <td>
+      <img height="48" src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+    </td>
+  </tr>
+  <tr>
     <td align="center"><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,postman&perline=7" alt="Tools" /></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma,vercel,postman&perline=7" alt="Tools" />
+    </td>
   </tr>
 </table>
 
