@@ -63,32 +63,32 @@ I'm a **Full-Stack Developer** who likes turning ideas into practical products, 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>🔬 Xplover Research Protocol</h3>
-      <p>A research-driven platform that turns credible scientific sources into accessible insights for Indonesian youth.</p>
+      <h3>🔒 ReturnLock</h3>
+      <p>Rental deposits that settle themselves. Smart contracts on Base plus Reactive Network automation release or split the deposit when the deadline passes, with no bot and no middleman.</p>
       <p>
-        <img src="https://img.shields.io/badge/Research-2E7D32?style=flat-square" />
-        <img src="https://img.shields.io/badge/Web3-2E7D32?style=flat-square" />
-        <img src="https://img.shields.io/badge/Community-2E7D32?style=flat-square" />
+        <img src="https://img.shields.io/badge/Smart_Contracts-2E7D32?style=flat-square" alt="Smart Contracts" />
+        <img src="https://img.shields.io/badge/Reactive_Network-2E7D32?style=flat-square" alt="Reactive Network" />
+        <img src="https://img.shields.io/badge/Base-2E7D32?style=flat-square" alt="Base" />
       </p>
-      <a href="https://github.com/fahrizapcode/xplover-research-protocol"><b>View Repository →</b></a>
+      <a href="https://github.com/fahrizapcode/return-lock"><b>View Repository →</b></a>
     </td>
     <td width="33%" valign="top">
-      <h3>📋 IF-Collab-FE</h3>
-      <p>A Trello-inspired collaboration platform for Informatics students to organize projects, tasks, and team activities.</p>
+      <h3>🕋 Bayyinah</h3>
+      <p>Per-pilgrim umrah booking verification. Checks tickets, hotels, and visas against their sources and anchors every status change as a hash on Base, without ever holding pilgrims' funds.</p>
       <p>
-        <img src="https://img.shields.io/badge/Full--Stack-2E7D32?style=flat-square" />
-        <img src="https://img.shields.io/badge/Collaboration-2E7D32?style=flat-square" />
-        <img src="https://img.shields.io/badge/Productivity-2E7D32?style=flat-square" />
+        <img src="https://img.shields.io/badge/Full--Stack-2E7D32?style=flat-square" alt="Full-Stack" />
+        <img src="https://img.shields.io/badge/Verification-2E7D32?style=flat-square" alt="Verification" />
+        <img src="https://img.shields.io/badge/Base-2E7D32?style=flat-square" alt="Base" />
       </p>
-      <a href="https://github.com/fahrizapcode/if-collab-fe"><b>View Repository →</b></a>
+      <a href="https://github.com/fahrizapcode/bayyinah-app"><b>View Repository →</b></a>
     </td>
     <td width="33%" valign="top">
       <h3>⛓️ HalalChain</h3>
       <p>Blockchain-based halal traceability using smart contracts and IPFS for verifiable batch and certification records.</p>
       <p>
-        <img src="https://img.shields.io/badge/Smart_Contracts-2E7D32?style=flat-square" />
-        <img src="https://img.shields.io/badge/IPFS-2E7D32?style=flat-square" />
-        <img src="https://img.shields.io/badge/Traceability-2E7D32?style=flat-square" />
+        <img src="https://img.shields.io/badge/Smart_Contracts-2E7D32?style=flat-square" alt="Smart Contracts" />
+        <img src="https://img.shields.io/badge/IPFS-2E7D32?style=flat-square" alt="IPFS" />
+        <img src="https://img.shields.io/badge/Traceability-2E7D32?style=flat-square" alt="Traceability" />
       </p>
       <a href="https://github.com/Fatihmaull/halal-chain"><b>View Repository →</b></a>
     </td>
@@ -100,7 +100,7 @@ I'm a **Full-Stack Developer** who likes turning ideas into practical products, 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fahrizapcode&show_icons=true&bg_color=0d1117&border_color=30363d&border_radius=10&title_color=66BB6A&icon_color=66BB6A&ring_color=66BB6A&text_color=c9d1d9" alt="GitHub Stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fahrizapcode&theme=github_dark" alt="GitHub Stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=fahrizapcode&background=0d1117&border=30363d&border_radius=10&ring=66BB6A&fire=66BB6A&currStreakLabel=66BB6A&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
 </p>
 
@@ -116,7 +116,8 @@ I'm a **Full-Stack Developer** who likes turning ideas into practical products, 
   <summary><b>📈 More stats</b></summary>
   <br />
   <p align="center">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahrizapcode&layout=compact&langs_count=8&bg_color=0d1117&border_color=30363d&border_radius=10&title_color=66BB6A&text_color=c9d1d9" alt="Top Languages" />
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fahrizapcode&theme=github_dark" alt="Repos per Language" />
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fahrizapcode&theme=github_dark" alt="Most Commit Language" />
   </p>
   <p align="center">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fahrizapcode&theme=github_dark" alt="Profile Summary" />
